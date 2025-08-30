@@ -1,0 +1,7 @@
+services: []
+jobs:
+  - name: solar-news-job
+    type: cron
+    env: python
+    schedule: "*/30 * * * *"
+    startCommand: "python news_bot.py"
